@@ -370,6 +370,8 @@
     /* ---------- Franja rápida de inicio ---------- */
     .home-strip{padding:34px 0 8px}
     .home-strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .home-video{margin:0 auto;max-width:860px;border-radius:20px;overflow:hidden;border:3px solid var(--dorado);box-shadow:var(--sombra);background:#000}
+    .home-video video{width:100%;display:block;aspect-ratio:16/9}
     @media(max-width:760px){.home-strip-grid{grid-template-columns:1fr}}
     .strip-item{background:var(--superficie);border:2px solid var(--borde);border-radius:var(--radio);padding:18px 20px;box-shadow:var(--sombra)}
     .strip-item strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.12rem;margin-bottom:4px}
@@ -562,6 +564,19 @@
             <span class="tile-label">Burritos</span>
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- Video: nuestros roles -->
+    <section class="section" aria-label="Video de nuestros roles" style="padding-top:0">
+      <div class="container">
+        <div class="split-head">
+          <h2>Nuestros roles</h2>
+          <p>Recién horneados, con glaseado y fresa. Toca el video para verlo.</p>
+        </div>
+        <figure class="home-video">
+          <video src="assets/video-nuestros-roles.mp4" poster="assets/roles-caseros-moldes.jpg" controls playsinline preload="metadata" aria-label="Video de nuestros roles de Oro y Miel"></video>
+        </figure>
       </div>
     </section>
 
