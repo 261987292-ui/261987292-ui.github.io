@@ -45,7 +45,7 @@
         "closes": "19:00"
       }
     ],
-    "sameAs": ["https://www.instagram.com/oromiel2026/"],
+    "sameAs": ["https://www.instagram.com/oromiel2026/", "https://www.facebook.com/profile.php?id=61597107446983"],
     "acceptsReservations": false
   }
   </script>
@@ -296,6 +296,69 @@
     .footer-wa{display:inline-flex;align-items:center;gap:8px;color:#7BE3A8;font-weight:600;text-decoration:none;padding:10px 4px;min-height:44px}
     .footer-wa:hover{text-decoration:underline}
 
+    /* ---------- Páginas (navegación por vistas) ---------- */
+    .page{display:none}
+    .page.active{display:block}
+    .nav-menu a.active{background-color:var(--morado-suave);font-weight:600;box-shadow:inset 0 -3px 0 var(--dorado)}
+
+    /* ---------- Banner rotativo (portada) ---------- */
+    .banner{position:relative;overflow:hidden;background-color:var(--morado-profundo);color:#fff;height:clamp(430px,64vh,580px);border-bottom:3px solid var(--dorado)}
+    .banner-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s}
+    .banner-slide.is-active{opacity:1;visibility:visible;z-index:1}
+    .banner-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .banner-shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(34,9,38,.92) 0%,rgba(58,19,64,.74) 52%,rgba(58,19,64,.30) 100%)}
+    .banner-copy{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:0 24px;height:100%;display:flex;flex-direction:column;justify-content:center;gap:14px}
+    .banner-kicker{font-weight:600;letter-spacing:.14em;font-size:.82rem;color:var(--dorado-claro);text-transform:uppercase}
+    .banner-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.2rem,6vw,4rem);font-weight:800;line-height:1.12;max-width:16ch;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+    .banner-copy p.lead{max-width:480px;font-weight:300;color:#F3E8F7;font-size:1.02rem}
+    .banner-copy .btn{align-self:flex-start;margin-top:6px}
+    .banner-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:2px solid var(--dorado);background:rgba(34,9,38,.55);color:#fff;font-size:1.5rem;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+    .banner-arrow:hover{background:rgba(34,9,38,.85)}
+    .banner-arrow.prev{left:14px}
+    .banner-arrow.next{right:14px}
+    .banner-dots{position:absolute;left:0;right:0;bottom:16px;z-index:3;display:flex;justify-content:center;gap:8px}
+    .banner-dot{width:12px;height:12px;min-height:12px;border-radius:50%;border:2px solid var(--dorado);background:transparent;padding:0}
+    .banner-dot.is-active{background:var(--dorado)}
+    @media(max-width:760px){.banner{height:480px}.banner-arrow{display:none}.banner-copy{padding:0 18px 34px;justify-content:flex-end}}
+
+    /* ---------- Franja rápida de inicio ---------- */
+    .home-strip{padding:34px 0 8px}
+    .home-strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media(max-width:760px){.home-strip-grid{grid-template-columns:1fr}}
+    .strip-item{background:var(--superficie);border:2px solid var(--borde);border-radius:var(--radio);padding:18px 20px;box-shadow:var(--sombra)}
+    .strip-item strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.12rem;margin-bottom:4px}
+    .strip-item p{color:var(--texto-suave);font-size:.9rem}
+    .strip-item a{color:var(--rosa);font-weight:600}
+
+    /* ---------- Redes sociales ---------- */
+    .social-section{background-color:var(--morado-oscuro);color:#fff;border-top:3px solid var(--dorado)}
+    .social-kicker{color:var(--dorado-claro);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem;margin-bottom:10px}
+    .social-section h2{font-size:clamp(2rem,5.5vw,3.4rem);margin-bottom:12px}
+    .social-section h2 span{color:var(--dorado-claro)}
+    .social-lead{color:#E9D8F2;font-weight:300;max-width:56ch;margin-bottom:30px}
+    .social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+    @media(max-width:760px){.social-grid{gap:8px}}
+    .social-grid a{border-radius:14px;overflow:hidden;display:block;aspect-ratio:1;border:2px solid transparent}
+    .social-grid a:hover,.social-grid a:focus-visible{border-color:var(--dorado)}
+    .social-grid img{width:100%;height:100%;object-fit:cover}
+    .fb-block{margin-top:44px;display:grid;grid-template-columns:1fr;gap:0;background:var(--superficie);color:var(--texto);border-radius:var(--radio);overflow:hidden;border:2px solid var(--dorado);box-shadow:var(--sombra)}
+    @media(min-width:820px){.fb-block{grid-template-columns:1fr 1fr}}
+    .fb-block img{width:100%;height:100%;min-height:220px;object-fit:cover}
+    .fb-copy{padding:28px 26px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+    .fb-copy h3{font-size:1.6rem}
+    .fb-copy p{color:var(--texto-suave);font-size:.95rem}
+    .fb-copy .btn{align-self:flex-start;background-color:#1877F2;color:#fff}
+    .fb-copy .btn:hover{background-color:#0F66D6}
+
+    /* ---------- Barra inferior móvil ---------- */
+    .bottom-bar{display:none}
+    @media(max-width:760px){
+      .bottom-bar{display:grid;grid-template-columns:1fr 1.25fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--morado-oscuro);border-top:2px solid var(--dorado);padding-bottom:env(safe-area-inset-bottom)}
+      .bottom-bar a{display:flex;align-items:center;justify-content:center;min-height:56px;color:#fff;text-decoration:none;font-weight:600;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+      .bottom-bar a.bb-wa{background:var(--whatsapp)}
+      body{padding-bottom:58px}
+    }
+
     /* ---------- Adaptación móvil ---------- */
     @media(max-width:760px){
       .container{padding:0 16px}
@@ -375,34 +438,60 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="nav-brand" href="#inicio"><img src="assets/logo.jpg" alt="Logotipo de Oro y Miel" width="38" height="38"><span>Oro y Miel</span></a>
+      <a class="nav-brand" href="#/inicio"><img src="assets/logo.jpg" alt="Logotipo de Oro y Miel" width="38" height="38"><span>Oro y Miel</span></a>
       <nav class="nav-menu" aria-label="Menú de navegación">
-        <a href="#inicio">Inicio</a>
-        <a href="#creaciones">Creaciones</a>
-        <a href="#menu">Menú</a>
-        <a href="#artesanal">Nosotros</a>
-        <a href="#horarios">Horarios</a>
-        <a href="#opiniones">Opiniones</a>
-        <a href="#pedidos" class="nav-wa">Pedidos (<span id="nav-count">0</span>)</a>
+        <a href="#/inicio" data-nav="inicio">Inicio</a>
+        <a href="#/menu" data-nav="menu">Menú</a>
+        <a href="#/historia" data-nav="historia">Historia</a>
+        <a href="#/ubicacion" data-nav="ubicacion">Ubicación</a>
+        <a href="#/opiniones" data-nav="opiniones">Opiniones</a>
+        <a href="#/redes" data-nav="redes">Síguenos</a>
+        <a href="#/menu" data-goto="menu" data-target="pedidos" class="nav-wa">Pedidos (<span id="nav-count">0</span>)</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- ================= HERO ================= -->
-    <section id="inicio" class="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-overlay" aria-hidden="true"></div>
-      <div class="hero-content">
-        <div class="hero-badge">
-          <img src="assets/logo.jpg" alt="Logotipo oficial de Oro y Miel" width="78" height="78">
-          <span>ORO Y MIEL · @oromiel2026</span>
+    <!-- ================= PÁGINA: INICIO ================= -->
+    <div class="page" data-page="inicio">
+    <!-- Banner rotativo -->
+    <section class="banner" id="inicio" aria-label="Anuncios destacados de Oro y Miel">
+      <article class="banner-slide is-active">
+        <img src="assets/hero.jpg" alt="Mesa de Oro y Miel con tamales, roles y champurrado recién hechos">
+        <div class="banner-shade" aria-hidden="true"></div>
+        <div class="banner-copy">
+          <p class="banner-kicker">Oro y Miel · Tijuana · @oromiel2026</p>
+          <h1 class="banner-title">El oro de la tradición, la miel de lo casero.</h1>
+          <p class="lead">Tamales, burritos, roles, champurrado y chocoflan recién hechos, solo para recoger.</p>
+          <a class="btn btn-gold" href="#/menu" data-goto="menu"><span>Ver el menú</span><span aria-hidden="true">→</span></a>
         </div>
-        <h1 id="hero-title">El oro de la tradición,<br>la miel de lo casero.</h1>
-        <div class="hero-bottom">
-          <p>¡Bienvenidos a Oro y Miel en Tijuana! Cada tamal, burrito, rol, champurrado y chocoflan se prepara de manera casera y artesanal, recién hecho para recoger (solo pickup).</p>
-          <a class="btn btn-gold" href="#menu"><span>Haz tu pedido hoy</span><span aria-hidden="true">→</span></a>
+      </article>
+      <article class="banner-slide" aria-hidden="true">
+        <img src="assets/roles-decorados.jpg" alt="Roles artesanales decorados con fresa, chocolate y galleta Oreo" loading="lazy">
+        <div class="banner-shade" aria-hidden="true"></div>
+        <div class="banner-copy">
+          <p class="banner-kicker">Recién horneados</p>
+          <h2 class="banner-title">Roles desde $70 MXN</h2>
+          <p class="lead">Natural, Oreo, mazapán y fresa a $70, y tres leches a $85. Salen del horno cada día de servicio.</p>
+          <a class="btn btn-gold" href="#/menu" data-goto="menu" data-target="card-roles" tabindex="-1"><span>Quiero roles</span><span aria-hidden="true">→</span></a>
         </div>
+      </article>
+      <article class="banner-slide" aria-hidden="true">
+        <img src="assets/champurrado-nuevo.jpg" alt="Champurrado en jarrito con canela y chocolate" loading="lazy">
+        <div class="banner-shade" aria-hidden="true"></div>
+        <div class="banner-copy">
+          <p class="banner-kicker">Especialidades del día</p>
+          <h2 class="banner-title">Champurrado calientito y chocoflan</h2>
+          <p class="lead">Champurrado desde $25 MXN en tres tamaños y chocoflan casero a $70, sujetos a disponibilidad del día.</p>
+          <a class="btn btn-gold" href="#/menu" data-goto="menu" data-target="card-champurrado" tabindex="-1"><span>Ver especialidades</span><span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <button type="button" class="banner-arrow prev" id="banner-prev" aria-label="Anuncio anterior">‹</button>
+      <button type="button" class="banner-arrow next" id="banner-next" aria-label="Anuncio siguiente">›</button>
+      <div class="banner-dots" role="group" aria-label="Elegir anuncio">
+        <button type="button" class="banner-dot is-active" data-slide="0" aria-label="Anuncio 1: bienvenida"></button>
+        <button type="button" class="banner-dot" data-slide="1" aria-label="Anuncio 2: roles"></button>
+        <button type="button" class="banner-dot" data-slide="2" aria-label="Anuncio 3: champurrado y chocoflan"></button>
       </div>
     </section>
 
@@ -414,15 +503,15 @@
           <p>Masa suave, rellenos caseros y el sazón familiar que hace especial cada bocado en Tijuana.</p>
         </div>
         <div class="tiles-3">
-          <a class="tile-card" href="#card-roles">
+          <a class="tile-card" href="#/menu" data-goto="menu" data-target="card-roles">
             <img src="assets/roles-decorados.jpg" alt="Roles artesanales con fresa, chocolate y galleta Oreo" loading="lazy">
             <span class="tile-label">Roles</span>
           </a>
-          <a class="tile-card" href="#card-tamales">
+          <a class="tile-card" href="#/menu" data-goto="menu" data-target="card-tamales">
             <img src="assets/escena-tamales.jpg" alt="Tamales caseros en hoja de maíz" loading="lazy">
             <span class="tile-label">Tamales</span>
           </a>
-          <a class="tile-card" href="#card-burritos">
+          <a class="tile-card" href="#/menu" data-goto="menu" data-target="card-burritos">
             <img src="assets/burritos.jpg" alt="Burritos de chorizo con papa y queso en tortilla de harina dorada" loading="lazy">
             <span class="tile-label">Burritos</span>
           </a>
@@ -430,7 +519,27 @@
       </div>
     </section>
 
-    <!-- ================= MENÚ Y PEDIDO ================= -->
+    <!-- Franja rápida: lo esencial sin bajar más -->
+    <section class="home-strip" aria-label="Información rápida">
+      <div class="container home-strip-grid">
+        <div class="strip-item">
+          <strong>Horario de servicio</strong>
+          <p>Lun, Mar, Jue y Vie · 7:00 AM – 7:00 PM. <a href="#/ubicacion" data-goto="ubicacion">Ver ubicación</a></p>
+        </div>
+        <div class="strip-item">
+          <strong>Solo pickup en Tijuana</strong>
+          <p>Canon de La Piedrera 16, Cañon de la Pedrera. Pide y recoge tu pedido recién hecho.</p>
+        </div>
+        <div class="strip-item">
+          <strong>Pide por WhatsApp</strong>
+          <p>Confirma disponibilidad y hora de recogida al <a href="https://wa.me/526643883535" target="_blank" rel="noopener">+52 664 388 3535</a>.</p>
+        </div>
+      </div>
+    </section>
+    </div><!-- /página inicio -->
+
+    <!-- ================= PÁGINA: MENÚ Y PEDIDO ================= -->
+    <div class="page" data-page="menu">
     <section id="menu" class="section menu-section" aria-labelledby="menu-title">
       <div class="container">
         <div class="section-head">
@@ -649,8 +758,10 @@
         </div>
       </div>
     </section>
+    </div><!-- /página menú -->
 
-    <!-- ================= NOSOTROS ================= -->
+    <!-- ================= PÁGINA: HISTORIA ================= -->
+    <div class="page" data-page="historia">
     <section id="artesanal" class="section artesanal" aria-labelledby="artesanal-title">
       <div class="container artesanal-grid">
         <div>
@@ -673,8 +784,10 @@
         </div>
       </div>
     </section>
+    </div><!-- /página historia -->
 
-    <!-- ================= HORARIOS Y PICKUP ================= -->
+    <!-- ================= PÁGINA: UBICACIÓN ================= -->
+    <div class="page" data-page="ubicacion">
     <section id="horarios" class="section" aria-labelledby="hours-title">
       <div class="container">
         <div class="split-head">
@@ -709,8 +822,10 @@
         </div>
       </div>
     </section>
+    </div><!-- /página ubicación -->
 
-    <!-- ================= OPINIONES ================= -->
+    <!-- ================= PÁGINA: OPINIONES ================= -->
+    <div class="page" data-page="opiniones">
     <section id="opiniones" class="section feedback" aria-labelledby="opiniones-title">
       <div class="feedback-bg" aria-hidden="true"></div>
       <div class="feedback-overlay" aria-hidden="true"></div>
@@ -746,6 +861,37 @@
         </div>
       </div>
     </section>
+    </div><!-- /página opiniones -->
+
+    <!-- ================= PÁGINA: REDES SOCIALES ================= -->
+    <div class="page" data-page="redes">
+    <section id="redes" class="section social-section" aria-labelledby="redes-title">
+      <div class="container">
+        <p class="social-kicker">Instagram</p>
+        <h2 id="redes-title">Síguenos en<br><span>@oromiel2026</span></h2>
+        <p class="social-lead">Así se ve lo que sale de la cocina de Oro y Miel: tamales calientitos, roles recién horneados y el champurrado del día. Toca cualquier foto para verla en Instagram.</p>
+        <div class="social-grid">
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/escena-tamales.jpg" alt="Tamales caseros en hoja de maíz de Oro y Miel" loading="lazy"></a>
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/roles-decorados.jpg" alt="Roles artesanales decorados de Oro y Miel" loading="lazy"></a>
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/burritos.jpg" alt="Burritos dorados en tortilla de harina de Oro y Miel" loading="lazy"></a>
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/champurrado-nuevo.jpg" alt="Champurrado en jarrito con canela de Oro y Miel" loading="lazy"></a>
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/flan.jpg" alt="Chocoflan casero con caramelo de Oro y Miel" loading="lazy"></a>
+          <a href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><img src="assets/empaque.jpg" alt="Rol de Oro y Miel empacado y listo para recoger" loading="lazy"></a>
+        </div>
+        <a class="btn btn-gold" href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener"><span>Ir a Instagram · @oromiel2026</span><span aria-hidden="true">↗</span></a>
+
+        <div class="fb-block">
+          <img src="assets/mesa.jpg" alt="Mesa de Oro y Miel con tamales, roles, chocoflan y champurrado" loading="lazy">
+          <div class="fb-copy">
+            <p class="social-kicker" style="color:#1877F2;margin:0">Facebook</p>
+            <h3>También estamos en Facebook</h3>
+            <p>En la página oficial de Oro y Miel publicamos los días de servicio, avisos de reapertura y las fotos del día. Síguenos ahí para no perderte ninguna publicación.</p>
+            <a class="btn" href="https://www.facebook.com/profile.php?id=61597107446983" target="_blank" rel="noopener"><span>Ir a Facebook · Oro y Miel</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div><!-- /página redes -->
   </main>
 
   <!-- ================= FOOTER ================= -->
@@ -768,6 +914,7 @@
           <h4>Redes sociales</h4>
           <div class="social-row">
             <a class="social-chip" href="https://www.instagram.com/oromiel2026/" target="_blank" rel="noopener">Instagram · @oromiel2026</a>
+            <a class="social-chip" href="https://www.facebook.com/profile.php?id=61597107446983" target="_blank" rel="noopener">Facebook · Oro y Miel</a>
             <a class="social-chip" href="https://wa.me/526643883535" target="_blank" rel="noopener">WhatsApp</a>
             <a class="social-chip" href="mailto:oro.miel.2026.pedidos@gmail.com">Correo electrónico</a>
           </div>
@@ -776,6 +923,13 @@
       </div>
     </div>
   </footer>
+
+  <!-- Barra inferior móvil: cómo llegar, WhatsApp y llamar -->
+  <nav class="bottom-bar" aria-label="Acciones rápidas">
+    <a href="https://maps.app.goo.gl/zPuHzPgKcutiAP9M9" target="_blank" rel="noopener">Cómo llegar</a>
+    <a class="bb-wa" href="https://wa.me/526643883535" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="tel:+526643883535">Llamar</a>
+  </nav>
 
   <script>
   (function(){
@@ -922,6 +1076,108 @@
     });
 
     renderCart();
+  })();
+  </script>
+
+  <script>
+  (function(){
+    "use strict";
+
+    /* ---------- Navegación por páginas ---------- */
+    var pages = document.querySelectorAll(".page");
+    var titles = {
+      inicio: "Oro y Miel | Recién Hechos en Tijuana (@oromiel2026)",
+      menu: "Menú y precios | Oro y Miel Tijuana",
+      historia: "Historia | Oro y Miel Tijuana",
+      ubicacion: "Ubicación y horarios | Oro y Miel Tijuana",
+      opiniones: "Opiniones | Oro y Miel Tijuana",
+      redes: "Síguenos · @oromiel2026 | Oro y Miel Tijuana"
+    };
+    var legacy = {
+      inicio:"inicio", creaciones:"inicio", menu:"menu", pedidos:"menu",
+      artesanal:"historia", historia:"historia", horarios:"ubicacion",
+      ubicacion:"ubicacion", opiniones:"opiniones", redes:"redes"
+    };
+    var pendingTarget = null;
+
+    function showPage(name, target){
+      if(!document.querySelector('.page[data-page="' + name + '"]')) name = "inicio";
+      pages.forEach(function(p){
+        p.classList.toggle("active", p.getAttribute("data-page") === name);
+      });
+      document.querySelectorAll("[data-nav]").forEach(function(a){
+        var on = a.getAttribute("data-nav") === name;
+        a.classList.toggle("active", on);
+        if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      });
+      if(titles[name]) document.title = titles[name];
+      if(target){
+        var el = document.getElementById(target);
+        if(el){ el.scrollIntoView({block:"start"}); return; }
+      }
+      window.scrollTo(0, 0);
+    }
+
+    function fromHash(){
+      var h = location.hash.replace(/^#\/?/, "").split("/")[0];
+      var target = pendingTarget; pendingTarget = null;
+      if(h.indexOf("card-") === 0){ target = h; h = "menu"; }
+      else if(h === "pedidos"){ target = "pedidos"; h = "menu"; }
+      else if(legacy[h]) h = legacy[h];
+      showPage(h || "inicio", target);
+    }
+    window.addEventListener("hashchange", fromHash);
+
+    document.querySelectorAll("[data-goto]").forEach(function(el){
+      el.addEventListener("click", function(e){
+        e.preventDefault();
+        var name = el.getAttribute("data-goto");
+        pendingTarget = el.getAttribute("data-target") || null;
+        if(location.hash === "#/" + name){
+          var t = pendingTarget; pendingTarget = null;
+          showPage(name, t);
+        } else {
+          location.hash = "#/" + name;
+        }
+      });
+    });
+
+    fromHash();
+
+    /* ---------- Banner rotativo ---------- */
+    var slides = Array.prototype.slice.call(document.querySelectorAll(".banner-slide"));
+    var dots = Array.prototype.slice.call(document.querySelectorAll(".banner-dot"));
+    var idx = 0, timer = null;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function go(i){
+      idx = (i + slides.length) % slides.length;
+      slides.forEach(function(s, k){
+        var on = k === idx;
+        s.classList.toggle("is-active", on);
+        if(on) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true");
+        s.querySelectorAll("a").forEach(function(a){ a.tabIndex = on ? 0 : -1; });
+      });
+      dots.forEach(function(d, k){ d.classList.toggle("is-active", k === idx); });
+    }
+    function start(){
+      if(reduceMotion || timer || slides.length < 2) return;
+      timer = setInterval(function(){ go(idx + 1); }, 5500);
+    }
+    function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+
+    document.getElementById("banner-next").addEventListener("click", function(){ go(idx + 1); stop(); start(); });
+    document.getElementById("banner-prev").addEventListener("click", function(){ go(idx - 1); stop(); start(); });
+    dots.forEach(function(d){
+      d.addEventListener("click", function(){ go(parseInt(d.getAttribute("data-slide"), 10)); stop(); start(); });
+    });
+    var banner = document.querySelector(".banner");
+    banner.addEventListener("pointerenter", stop);
+    banner.addEventListener("pointerleave", start);
+    banner.addEventListener("focusin", stop);
+    banner.addEventListener("focusout", start);
+    document.addEventListener("visibilitychange", function(){ if(document.hidden) stop(); else start(); });
+    start();
   })();
   </script>
 </body>
