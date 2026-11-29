@@ -211,6 +211,52 @@
     .cart-actions{display:flex;flex-wrap:wrap;gap:12px}
     .cart-note{margin-top:16px;font-size:.85rem;color:var(--texto-suave)}
 
+    /* ---------- Pedidos anticipados de diciembre ---------- */
+    .dec-card{background-color:var(--superficie);color:var(--texto);border:2px solid var(--dorado);border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);margin-bottom:42px;scroll-margin-top:96px}
+    .dec-media{aspect-ratio:16/7;overflow:hidden}
+    .dec-media img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+    .dec-body{padding:28px 24px}
+    .dec-kicker{color:var(--rosa);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
+    .dec-body h3{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:10px}
+    .dec-lead{color:var(--texto-suave);max-width:62ch;margin-bottom:20px}
+    .dec-prices{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+    .dec-prices li{background-color:var(--morado-suave);border:1.5px solid var(--borde);border-radius:12px;padding:12px 14px}
+    .dec-prices strong{display:block;font-size:.85rem;font-weight:600;color:var(--texto-suave)}
+    .dec-prices span{font-weight:700;font-size:1.12rem;color:var(--rosa)}
+    .dec-prices li.dec-offer{background-color:var(--rosa-claro);border-color:var(--rosa)}
+    .dec-prices li.dec-offer span{font-size:1rem}
+    @media(max-width:640px){.dec-prices{grid-template-columns:1fr}}
+    .dec-sub{font-weight:600;margin-bottom:6px}
+    .dec-flavors{display:flex;flex-direction:column}
+    .dec-flavor{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:12px 0;border-bottom:1px dashed var(--borde)}
+    .dec-flavor:last-child{border-bottom:none}
+    .dec-flavor-name{font-weight:600;flex:1 1 170px}
+    .dec-pack{display:flex;align-items:center;gap:12px}
+    .dec-pack-label{font-size:.85rem;font-weight:500;color:var(--texto-suave);min-width:74px;text-align:right}
+    .dec-dates{display:grid;grid-template-columns:1fr;gap:16px;margin:22px 0 6px}
+    @media(min-width:760px){.dec-dates{grid-template-columns:1fr 1fr}}
+    .dec-date-block{background-color:var(--morado-suave);border:1.5px solid var(--borde);border-radius:12px;padding:16px}
+    .dec-date-block h4{font-size:1.15rem;margin-bottom:4px}
+    .dec-date-block p{font-size:.9rem;color:var(--texto-suave);margin-bottom:12px}
+    .dec-chips{display:flex;flex-direction:column;gap:8px}
+    .dec-chip{border:2px solid var(--morado-medio);background:transparent;color:var(--texto);border-radius:999px;padding:10px 16px;font-size:.9rem;font-weight:600;text-align:center}
+    .dec-chip:hover{background-color:var(--superficie)}
+    .dec-chip.is-selected{background-color:var(--morado-profundo);border-color:var(--morado-profundo);color:#fff}
+    @media (prefers-color-scheme: dark){.dec-chip.is-selected{background-color:var(--dorado);border-color:var(--dorado);color:var(--morado-oscuro)}}
+    .dec-error{color:var(--rosa);font-size:.9rem;font-weight:600;margin:12px 0 0}
+    @media (prefers-color-scheme: dark){.dec-error{color:#F28BBE}}
+    .dec-summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1.5px solid var(--borde);margin-top:18px;padding-top:18px}
+    .dec-summary .dec-count{display:block;font-size:.9rem;color:var(--texto-suave)}
+    .dec-summary .dec-total{font-size:1.5rem;font-weight:700;color:var(--rosa)}
+    .dec-offer-note{width:100%;background-color:var(--rosa-claro);color:var(--rosa);font-weight:600;font-size:.9rem;border-radius:10px;padding:10px 14px}
+    .dec-note{margin-top:14px;font-size:.85rem;color:var(--texto-suave)}
+    @media(max-width:760px){
+      .dec-media{aspect-ratio:16/9}
+      .dec-body{padding:22px 16px}
+      .dec-pack-label{min-width:0;text-align:left}
+      .dec-summary .btn{width:100%}
+    }
+
     /* ---------- Nosotros ---------- */
     .artesanal{position:relative;overflow:hidden;background-color:var(--morado-oscuro);color:#fff;border-top:3px solid var(--dorado);border-bottom:3px solid var(--dorado)}
     .artesanal::before{content:"";position:absolute;inset:0;z-index:0;background-image:url('assets/fondo-nosotros.jpg');background-size:cover;background-position:center}
@@ -741,6 +787,130 @@
           </article>
         </div>
 
+        <!-- Pedidos anticipados de diciembre: docenas y medias docenas -->
+        <article class="dec-card" id="diciembre" aria-labelledby="diciembre-title">
+          <div class="dec-media"><img src="assets/escena-tamales.jpg" alt="Tamales caseros en hoja de maíz de Oro y Miel" loading="lazy"></div>
+          <div class="dec-body">
+            <p class="dec-kicker">Navidad y Año Nuevo · Solo en diciembre</p>
+            <h3 id="diciembre-title">Tamales por docena y media docena</h3>
+            <p class="dec-lead">Aparta tus tamales para las fiestas con pedido anticipado, en los cuatro sabores de la casa: res, pollo en salsa verde, en salsa roja y queso. Arma tu pedido aquí y confírmalo por WhatsApp con tu fecha de recogida.</p>
+            <ul class="dec-prices">
+              <li><strong>Media docena (6)</strong><span>$228 MXN</span></li>
+              <li><strong>Docena (12)</strong><span>$456 MXN</span></li>
+              <li class="dec-offer"><strong>Oferta · desde 3 docenas</strong><span>$35 MXN por tamal · docena $420 MXN</span></li>
+            </ul>
+            <p class="dec-sub">Elige cuántas docenas o medias docenas quieres de cada sabor:</p>
+            <div class="dec-flavors">
+              <div class="dec-flavor" data-dec-flavor="Res">
+                <span class="dec-flavor-name">Res</span>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">Docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="docena" aria-label="Quitar una docena de tamales de res">−</button>
+                    <span class="qty" data-dec-qty="docena" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="docena" aria-label="Agregar una docena de tamales de res">+</button>
+                  </div>
+                </div>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">½ docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="media" aria-label="Quitar media docena de tamales de res">−</button>
+                    <span class="qty" data-dec-qty="media" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="media" aria-label="Agregar media docena de tamales de res">+</button>
+                  </div>
+                </div>
+              </div>
+              <div class="dec-flavor" data-dec-flavor="Pollo en salsa verde">
+                <span class="dec-flavor-name">Pollo en salsa verde</span>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">Docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="docena" aria-label="Quitar una docena de tamales de pollo en salsa verde">−</button>
+                    <span class="qty" data-dec-qty="docena" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="docena" aria-label="Agregar una docena de tamales de pollo en salsa verde">+</button>
+                  </div>
+                </div>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">½ docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="media" aria-label="Quitar media docena de tamales de pollo en salsa verde">−</button>
+                    <span class="qty" data-dec-qty="media" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="media" aria-label="Agregar media docena de tamales de pollo en salsa verde">+</button>
+                  </div>
+                </div>
+              </div>
+              <div class="dec-flavor" data-dec-flavor="En salsa roja">
+                <span class="dec-flavor-name">En salsa roja</span>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">Docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="docena" aria-label="Quitar una docena de tamales en salsa roja">−</button>
+                    <span class="qty" data-dec-qty="docena" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="docena" aria-label="Agregar una docena de tamales en salsa roja">+</button>
+                  </div>
+                </div>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">½ docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="media" aria-label="Quitar media docena de tamales en salsa roja">−</button>
+                    <span class="qty" data-dec-qty="media" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="media" aria-label="Agregar media docena de tamales en salsa roja">+</button>
+                  </div>
+                </div>
+              </div>
+              <div class="dec-flavor" data-dec-flavor="Queso">
+                <span class="dec-flavor-name">Queso</span>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">Docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="docena" aria-label="Quitar una docena de tamales de queso">−</button>
+                    <span class="qty" data-dec-qty="docena" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="docena" aria-label="Agregar una docena de tamales de queso">+</button>
+                  </div>
+                </div>
+                <div class="dec-pack">
+                  <span class="dec-pack-label">½ docena</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" data-dec-action="remove" data-pack="media" aria-label="Quitar media docena de tamales de queso">−</button>
+                    <span class="qty" data-dec-qty="media" aria-live="polite">0</span>
+                    <button type="button" class="step-btn add" data-dec-action="add" data-pack="media" aria-label="Agregar media docena de tamales de queso">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dec-dates">
+              <div class="dec-date-block">
+                <h4>Para Navidad</h4>
+                <p>Pide a más tardar el <strong>domingo 20 de diciembre</strong> y elige tu día de recogida:</p>
+                <div class="dec-chips">
+                  <button type="button" class="dec-chip" data-pickup="Jueves 24 de diciembre" aria-pressed="false">Jueves 24 de diciembre</button>
+                  <button type="button" class="dec-chip" data-pickup="Viernes 25 de diciembre" aria-pressed="false">Viernes 25 de diciembre</button>
+                </div>
+              </div>
+              <div class="dec-date-block">
+                <h4>Para Año Nuevo</h4>
+                <p>Pide a más tardar el <strong>domingo 27 de diciembre</strong> y elige tu día de recogida:</p>
+                <div class="dec-chips">
+                  <button type="button" class="dec-chip" data-pickup="Jueves 31 de diciembre" aria-pressed="false">Jueves 31 de diciembre</button>
+                  <button type="button" class="dec-chip" data-pickup="Viernes 1 de enero" aria-pressed="false">Viernes 1 de enero</button>
+                </div>
+              </div>
+            </div>
+
+            <p class="dec-error" id="dec-error" role="alert" hidden></p>
+            <div class="dec-summary">
+              <p class="dec-offer-note" id="dec-offer-note" hidden>Oferta aplicada: desde 3 docenas pagas $35 MXN por tamal en todo tu pedido de diciembre.</p>
+              <div>
+                <span class="dec-count" id="dec-count">0 tamales apartados</span>
+                <span class="dec-total" id="dec-total">$0 MXN</span>
+              </div>
+              <button type="button" class="btn btn-wa" id="dec-send">Confirmar pedido de diciembre por WhatsApp</button>
+            </div>
+            <p class="dec-note">Recogida en Canon de La Piedrera 16, Cañon de la Pedrera, Tijuana · 7:00 AM – 7:00 PM · Solo pickup. Tu apartado también se suma a «Tu pedido rápido», justo aquí abajo.</p>
+          </div>
+        </article>
+
         <!-- Carrito / pedido -->
         <div class="cart-panel" id="pedidos" aria-labelledby="cart-title">
           <div class="cart-top">
@@ -937,6 +1107,44 @@
     var WA_URL = "https://wa.me/526643883535";
     var cart = {};
 
+    /* Pedidos anticipados de diciembre: docenas y medias docenas de tamales.
+       Precio normal $38 por tamal (docena $456, media $228);
+       desde 3 docenas (36 tamales) todo el pedido sale a $35 por tamal. */
+    var DEC_FLAVORS = ["Res", "Pollo en salsa verde", "En salsa roja", "Queso"];
+    var decState = {};
+    DEC_FLAVORS.forEach(function(f){ decState[f] = { docena: 0, media: 0 }; });
+    var decPickup = "";
+
+    function decTotals(){
+      var docenas = 0, medias = 0;
+      DEC_FLAVORS.forEach(function(f){
+        docenas += decState[f].docena;
+        medias += decState[f].media;
+      });
+      var tamales = docenas * 12 + medias * 6;
+      var unit = tamales >= 36 ? 35 : 38;
+      return { tamales: tamales, unit: unit, amount: tamales * unit, offer: tamales >= 36 };
+    }
+
+    function decEntries(){
+      var dt = decTotals();
+      var out = [];
+      DEC_FLAVORS.forEach(function(f){
+        [["docena", 12, "docena"], ["media", 6, "media docena"]].forEach(function(p){
+          var q = decState[f][p[0]];
+          if(q > 0){
+            out.push({
+              qty: q,
+              label: "Tamales · " + p[2] + " diciembre (" + f + ")",
+              tamales: q * p[1],
+              sub: q * p[1] * dt.unit
+            });
+          }
+        });
+      });
+      return out;
+    }
+
     function money(n){ return "$" + n + " MXN"; }
 
     var rows = document.querySelectorAll(".menu-card .stepper");
@@ -971,6 +1179,18 @@
         li.appendChild(left); li.appendChild(right);
         listEl.appendChild(li);
       });
+      decEntries().forEach(function(en){
+        total += en.sub; count += en.tamales;
+        var li = document.createElement("li");
+        li.className = "cart-item";
+        var left = document.createElement("span");
+        left.textContent = en.qty + " × " + en.label;
+        var right = document.createElement("span");
+        right.className = "sub";
+        right.textContent = money(en.sub);
+        li.appendChild(left); li.appendChild(right);
+        listEl.appendChild(li);
+      });
       emptyEl.style.display = count === 0 ? "block" : "none";
       totalEl.textContent = money(total);
       navCount.textContent = count;
@@ -997,15 +1217,64 @@
       });
     });
 
+    /* Controles de la sección de diciembre */
+    function renderDecember(){
+      document.querySelectorAll(".dec-flavor").forEach(function(rowEl){
+        var f = rowEl.getAttribute("data-dec-flavor");
+        rowEl.querySelectorAll("[data-dec-qty]").forEach(function(span){
+          span.textContent = decState[f][span.getAttribute("data-dec-qty")];
+        });
+      });
+      var dt = decTotals();
+      document.getElementById("dec-count").textContent = dt.tamales + (dt.tamales === 1 ? " tamal apartado" : " tamales apartados");
+      document.getElementById("dec-total").textContent = money(dt.amount);
+      document.getElementById("dec-offer-note").hidden = !dt.offer;
+    }
+
+    document.querySelectorAll(".dec-flavor").forEach(function(rowEl){
+      var f = rowEl.getAttribute("data-dec-flavor");
+      rowEl.addEventListener("click", function(e){
+        var btn = e.target.closest("[data-dec-action]");
+        if(!btn) return;
+        var pack = btn.getAttribute("data-pack");
+        var cur = decState[f][pack];
+        if(btn.getAttribute("data-dec-action") === "add") decState[f][pack] = cur + 1;
+        else decState[f][pack] = Math.max(0, cur - 1);
+        document.getElementById("dec-error").hidden = true;
+        renderDecember();
+        renderCart();
+      });
+    });
+
+    document.querySelectorAll(".dec-chip").forEach(function(chip){
+      chip.addEventListener("click", function(){
+        decPickup = chip.getAttribute("data-pickup");
+        document.querySelectorAll(".dec-chip").forEach(function(c){
+          var on = c === chip;
+          c.classList.toggle("is-selected", on);
+          c.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        document.getElementById("dec-error").hidden = true;
+      });
+    });
+
     document.getElementById("clear-cart").addEventListener("click", function(){
       cart = {};
+      DEC_FLAVORS.forEach(function(f){ decState[f] = { docena: 0, media: 0 }; });
+      decPickup = "";
+      document.querySelectorAll(".dec-chip").forEach(function(c){
+        c.classList.remove("is-selected");
+        c.setAttribute("aria-pressed", "false");
+      });
+      renderDecember();
       renderCart();
     });
 
-    document.getElementById("send-wa").addEventListener("click", function(){
+    function sendOrder(){
       var keys = Object.keys(cart);
+      var dt = decTotals();
       var lines;
-      if(keys.length === 0){
+      if(keys.length === 0 && dt.tamales === 0){
         lines = ["Hola Oro y Miel (@oromiel2026), quiero consultar disponibilidad del día para hacer un pedido pickup en Tijuana."];
       } else {
         var total = 0;
@@ -1016,9 +1285,38 @@
           total += sub;
           lines.push("• " + it.qty + " × " + it.name + (it.flavor ? " (" + it.flavor + ")" : "") + " — " + money(sub));
         });
+        if(dt.tamales > 0){
+          if(keys.length > 0) lines.push("");
+          lines.push("Pedido anticipado de diciembre:");
+          decEntries().forEach(function(en){
+            lines.push("• " + en.qty + " × " + en.label + " — " + money(en.sub));
+          });
+          total += dt.amount;
+          if(dt.offer) lines.push("Oferta aplicada: $35 MXN por tamal desde 3 docenas.");
+          lines.push("Fecha de recogida: " + (decPickup || "por confirmar (24, 25 o 31 de diciembre, o 1 de enero)"));
+        }
         lines.push("", "Total estimado: " + money(total), "¿Me confirman disponibilidad y hora de recogida?");
       }
       window.open(WA_URL + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+    }
+
+    document.getElementById("send-wa").addEventListener("click", sendOrder);
+
+    document.getElementById("dec-send").addEventListener("click", function(){
+      var dt = decTotals();
+      var decError = document.getElementById("dec-error");
+      if(dt.tamales === 0){
+        decError.textContent = "Elige al menos una docena o media docena de algún sabor para apartar tu pedido.";
+        decError.hidden = false;
+        return;
+      }
+      if(!decPickup){
+        decError.textContent = "Elige tu fecha de recogida: jueves 24 o viernes 25 de diciembre para Navidad, o jueves 31 de diciembre o viernes 1 de enero para Año Nuevo.";
+        decError.hidden = false;
+        return;
+      }
+      decError.hidden = true;
+      sendOrder();
     });
 
     /* Resalta el día actual en la tabla de horarios */
@@ -1075,6 +1373,7 @@
       window.open(WA_URL + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
     });
 
+    renderDecember();
     renderCart();
   })();
   </script>
