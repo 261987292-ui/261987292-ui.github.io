@@ -372,6 +372,9 @@
     .home-strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .home-video{margin:0 auto;max-width:860px;border-radius:20px;overflow:hidden;border:3px solid var(--dorado);box-shadow:var(--sombra);background:#000}
     .home-video video{width:100%;display:block;aspect-ratio:16/9}
+    .legal h2{margin-bottom:8px}
+    .legal h3{margin:24px 0 6px;font-size:1.15rem}
+    .legal p{margin:0 0 10px;max-width:760px}
     @media(max-width:760px){.home-strip-grid{grid-template-columns:1fr}}
     .strip-item{background:var(--superficie);border:2px solid var(--borde);border-radius:var(--radio);padding:18px 20px;box-shadow:var(--sombra)}
     .strip-item strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.12rem;margin-bottom:4px}
@@ -1079,6 +1082,34 @@
       </div>
     </section>
     </div><!-- /página redes -->
+
+    <!-- ================= PÁGINA: AVISO DE PRIVACIDAD ================= -->
+    <div class="page" data-page="privacidad">
+    <section class="section legal" aria-labelledby="privacidad-title">
+      <div class="container">
+        <p class="kicker">Oro y Miel · Tijuana</p>
+        <h2 id="privacidad-title">Aviso de privacidad</h2>
+        <p><em>Última actualización: 29 de noviembre de 2026.</em></p>
+        <p><strong>Oro y Miel</strong>, con domicilio en Canon de La Piedrera 16, Cañon de la Pedrera, 22035, Tijuana, B.C., es responsable del tratamiento de los datos personales que nos compartes al hacer un pedido o al contactarnos.</p>
+        <h3>Qué datos recopilamos</h3>
+        <p>Cuando pides por WhatsApp nos compartes tu nombre, tu número de teléfono, los productos y sabores que quieres, y la fecha y hora de recogida. En este sitio web no pedimos ningún dato: no hay cuentas ni pagos en línea. El sitio usa Google Analytics, que recoge información anónima de uso (páginas visitadas, tipo de dispositivo y ubicación aproximada). En Facebook e Instagram, tus interacciones se rigen por las políticas de esas plataformas.</p>
+        <h3>Para qué los usamos</h3>
+        <p>Únicamente para preparar tu pedido, confirmar disponibilidad y hora de recogida, y responder tus mensajes. No usamos tus datos para otros fines ni los vendemos.</p>
+        <h3>Con quién se comparten</h3>
+        <p>Solo con los proveedores necesarios para atenderte: WhatsApp (Meta) para los mensajes de tu pedido y Google para la analítica del sitio. Si pides a través de una aplicación de entrega, tus datos de ese pedido se comparten con esa plataforma para procesarlo.</p>
+        <h3>Cuánto tiempo los guardamos</h3>
+        <p>Los datos de tus pedidos se guardan solo el tiempo necesario para atenderte y cumplir nuestras obligaciones fiscales. Puedes pedirnos que eliminemos tus datos de contacto cuando quieras.</p>
+        <h3>Tus derechos (ARCO)</h3>
+        <p>Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, puedes ejercer tus derechos de acceso, rectificación, cancelación y oposición sobre tus datos personales. Escríbenos por WhatsApp al +52 664 388 3535 o al correo oro.miel.2026.pedidos@gmail.com y te atendemos.</p>
+        <h3>Menores de edad</h3>
+        <p>No recopilamos datos personales de menores de edad de forma intencional. Si eres menor, pide a un adulto que haga el pedido por ti.</p>
+        <h3>Cambios a este aviso</h3>
+        <p>Si cambiamos este aviso, publicaremos la versión actualizada en esta misma página con su fecha de actualización.</p>
+        <h3>Contacto</h3>
+        <p>Oro y Miel · Canon de La Piedrera 16, Cañon de la Pedrera, 22035, Tijuana, B.C. · WhatsApp +52 664 388 3535 · oro.miel.2026.pedidos@gmail.com · Instagram @oromiel2026</p>
+      </div>
+    </section>
+    </div><!-- /página privacidad -->
   </main>
 
   <!-- ================= FOOTER ================= -->
@@ -1107,6 +1138,10 @@
           </div>
         </div>
         <a class="footer-wa" href="https://wa.me/526643883535?text=Hola%20Oro%20y%20Miel%20(@oromiel2026)%2C%20quiero%20confirmar%20mi%20pedido." target="_blank" rel="noopener"><span>Escríbenos por WhatsApp</span><span aria-hidden="true">↗</span></a>
+        <div class="footer-block">
+          <h4>Legal</h4>
+          <p><a href="#/privacidad" data-goto="privacidad">Aviso de privacidad</a></p>
+        </div>
       </div>
     </div>
   </footer>
@@ -1407,7 +1442,8 @@
       historia: "Historia | Oro y Miel Tijuana",
       ubicacion: "Ubicación y horarios | Oro y Miel Tijuana",
       opiniones: "Opiniones | Oro y Miel Tijuana",
-      redes: "Síguenos · @oromiel2026 | Oro y Miel Tijuana"
+      redes: "Síguenos · @oromiel2026 | Oro y Miel Tijuana",
+      privacidad: "Aviso de privacidad | Oro y Miel Tijuana"
     };
     var legacy = {
       inicio:"inicio", creaciones:"inicio", menu:"menu", pedidos:"menu",
